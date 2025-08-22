@@ -1,0 +1,46 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-pump-900 via-pump-800 to-pump-900 min-h-screen text-white;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-xl;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-pump-300 to-pump-100 bg-clip-text text-transparent;
+  }
+  
+  .pump-button {
+    @apply bg-gradient-to-r from-pump-500 to-pump-600 hover:from-pump-600 hover:to-pump-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .pump-button-outline {
+    @apply border-2 border-pump-400 text-pump-300 hover:bg-pump-400 hover:text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+  }
+}
+
+.tier-glow-bronze {
+  box-shadow: 0 0 20px rgba(205, 127, 50, 0.5);
+}
+
+.tier-glow-silver {
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.5);
+}
+
+.tier-glow-gold {
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #0ea5e9 0%, #38bdf8 100%);
+  border-radius: 10px;
+  height: 8px;
+  transition: width 0.3s ease-in-out;
+}
